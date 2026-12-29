@@ -14,6 +14,8 @@ colors:
   - blauw
   - blauw
   - donker blauw
+  - zwart
+  - zilver
 isPersonalizable: false
 image: /assets/uploads/2025-05-12_91f77626f2ccf.webp
 ---
