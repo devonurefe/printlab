@@ -12,7 +12,6 @@ colors:
   - rainboow
   - geel
   - blauw
-  - blauw
   - donker blauw
   - zwart
   - zilver
