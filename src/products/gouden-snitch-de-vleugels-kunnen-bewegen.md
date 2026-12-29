@@ -7,8 +7,10 @@ colors:
   - licht blauw
   - wit
   - rood
-  - groen rainboow
-  - geel blauw
+  - groen
+  - rainboow
+  - geel
+  - blauw
   - donker blauw
   - zilver
   - zwart
