@@ -14,8 +14,6 @@ description: >-
 price: 2.5
 stock: 5
 colors:
-  - Licht blauw
-  - wit
   - rood
   - zilver
   - zwart
