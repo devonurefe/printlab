@@ -14,7 +14,7 @@ colors:
   - geel
   - zilver
   - blauw
-  - donker blauw
+  - doorzichtig
 isPersonalizable: false
 image: /assets/uploads/whatsapp-image-2026-09-07-at-16.27.08-2-.jpeg
 ---
