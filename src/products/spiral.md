@@ -4,8 +4,6 @@ description: "3d spiral "
 price: 2.5
 stock: 5
 colors:
-  - Licht blauw
-  - wit
   - rood
   - groen
   - blauw
