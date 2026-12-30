@@ -9,9 +9,9 @@ colors:
   - rainboow
   - geel
   - blauw
-  - donker blauw
   - zilver
   - zwart
+  - doorzichtig
 isPersonalizable: false
 image: /assets/uploads/2025-09-29_ff3d4bd688e0d8.webp
 ---
