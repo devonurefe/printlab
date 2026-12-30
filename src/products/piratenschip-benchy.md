@@ -8,8 +8,6 @@ description: ' Stoer Piratenschip "Benchy" met Schatkist & Kapitein – 3D Print
 price: 3
 stock: 5
 colors:
-  - Licht blauw
-  - wit
   - rood
   - groen
   - rainboow
