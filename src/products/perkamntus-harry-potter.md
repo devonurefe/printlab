@@ -4,8 +4,7 @@ description: super koele figuur van albus perkamentus. veel detais.
 price: 4
 stock: 5
 colors:
-  - licht blauw
-  - wit rood
+  - rood
   - groen
   - rainboow
   - geel
