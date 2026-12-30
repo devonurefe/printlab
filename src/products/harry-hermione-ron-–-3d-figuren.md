@@ -11,11 +11,11 @@ colors:
   - blauw
   - rood
   - geel
-  - donker blauw
   - groen
   - rainboow
   - zilver
   - zwart
+  - doorzichtig
 isPersonalizable: false
 image: /assets/uploads/79e4856cc89380d6-1-.webp
 ---
