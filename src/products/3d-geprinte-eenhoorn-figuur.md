@@ -7,8 +7,6 @@ description: >-
 price: 3
 stock: 5
 colors:
-  - Licht blauw
-  - wit
   - rood
   - groen
   - rainboow
