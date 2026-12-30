@@ -5,16 +5,14 @@ description: een pervekte toverstaf voor lievhebbers van harry potter. hett is
 price: 3
 stock: 5
 colors:
-  - licht blauw
-  - wit
   - rood
   - groen
   - rainboow
   - geel
   - blauw
-  - donker blauw
   - zwart
   - zilver
+  - doorzichtig
 isPersonalizable: false
 image: /assets/uploads/2025-05-12_91f77626f2ccf.webp
 ---
