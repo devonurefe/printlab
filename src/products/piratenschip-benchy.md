@@ -13,9 +13,9 @@ colors:
   - rainboow
   - geel
   - blauw
-  - donker blauw
   - zwart
   - zilver
+  - doorzichtig
 isPersonalizable: false
 image: /assets/uploads/whatsapp-image-2026-09-07-at-16.27.08-3-.jpeg
 ---
