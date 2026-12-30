@@ -1,5 +1,5 @@
 ---
-title: 3D Geprinte "Lord of the Rings" Dual-Perspective Sculptuur / Boekensteun
+title: '3D Geprinte "Lord of the Rings" Dual-Perspective Sculptuur / '
 description: >-
   Een uniek collector's item voor echte Midden-aarde fans! Van voren gezien
   toont dit kunstwerk het iconische "Lord of the Rings"-logo, maar van boven of
