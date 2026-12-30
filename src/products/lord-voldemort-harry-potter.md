@@ -4,8 +4,6 @@ description: super vette lord voldemort karakter.van harry potter.detais zijn su
 price: 4
 stock: 5
 colors:
-  - licht blauw
-  - wit
   - rood
   - groen
   - rainboow
