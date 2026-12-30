@@ -1,5 +1,5 @@
 ---
-title: "perkamntus(harry potter "
+title: "perkamentus(harry potter "
 description: super koele figuur van albus perkamentus. veel detais.
 price: 4
 stock: 5
